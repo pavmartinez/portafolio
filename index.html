@@ -1,1 +1,406 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Paula Martinez | Portafolio</title>
 
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+<style>
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+html{
+    scroll-behavior:smooth;
+}
+
+body{
+    font-family:'Poppins',sans-serif;
+    color:#333;
+    background:#fff;
+}
+
+/*==========================
+NAVBAR
+===========================*/
+
+header{
+    background:#FFFCD8;
+    position:sticky;
+    top:0;
+    z-index:100;
+    box-shadow:0 2px 8px rgba(0,0,0,.08);
+}
+
+nav{
+    max-width:1200px;
+    margin:auto;
+    height:90px;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+}
+
+.logo{
+    text-align:center;
+    line-height:1.1;
+    font-size:28px;
+    font-weight:500;
+}
+
+nav ul{
+    display:flex;
+    list-style:none;
+    gap:55px;
+}
+
+nav a{
+    text-decoration:none;
+    color:#222;
+    font-weight:600;
+    transition:.3s;
+}
+
+nav a:hover{
+    color:#7f9652;
+}
+
+/*==========================
+HERO
+===========================*/
+
+.hero{
+    max-width:1200px;
+    margin:auto;
+    min-height:650px;
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    align-items:center;
+    gap:80px;
+    padding:80px 20px;
+}
+
+.hero-image{
+
+    width:420px;
+    height:420px;
+    background:#DCE9A8;
+    border-radius:20px;
+    justify-self:center;
+}
+
+.hero-text h1{
+    font-size:56px;
+    margin-bottom:20px;
+}
+
+.hero-text p{
+    font-size:18px;
+    line-height:1.8;
+    margin-bottom:40px;
+}
+
+.btn{
+    display:inline-block;
+    padding:15px 42px;
+    border-radius:50px;
+    background:#F6C9DF;
+    color:#222;
+    text-decoration:none;
+    font-weight:600;
+    transition:.3s;
+}
+
+.btn:hover{
+    transform:translateY(-3px);
+}
+
+/*==========================
+SERVICIOS
+===========================*/
+
+.services{
+
+    background:#FFFCD8;
+    padding:90px 20px;
+}
+
+.services-container{
+
+    max-width:1200px;
+    margin:auto;
+
+    display:flex;
+    justify-content:space-around;
+    gap:40px;
+}
+
+.service{
+
+    text-align:center;
+}
+
+.icon{
+
+    width:120px;
+    height:120px;
+    background:#DCE9A8;
+    border-radius:50%;
+    margin:auto;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    font-size:45px;
+}
+
+.service h3{
+
+    margin-top:20px;
+    font-size:22px;
+}
+
+/*==========================
+PROYECTOS
+===========================*/
+
+.projects{
+
+    max-width:1200px;
+    margin:auto;
+    padding:120px 20px;
+
+    display:grid;
+    grid-template-columns:300px 1fr;
+    gap:70px;
+    align-items:start;
+}
+
+.projects h2{
+
+    font-size:46px;
+    line-height:1.2;
+}
+
+.project-grid{
+
+    display:grid;
+    grid-template-columns:repeat(2,1fr);
+    gap:35px;
+}
+
+.project{
+
+    height:430px;
+    background:#F6C9DF;
+    border-radius:20px;
+}
+
+/*==========================
+CONTACTO
+===========================*/
+
+.contact{
+
+    background:#DCE9A8;
+    padding:70px 20px;
+    text-align:center;
+}
+
+.contact h2{
+
+    margin-bottom:40px;
+}
+
+.social{
+
+    display:flex;
+    justify-content:center;
+    gap:70px;
+}
+
+.social a{
+
+    width:70px;
+    height:70px;
+    border-radius:50%;
+    background:#fff;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    font-size:26px;
+    text-decoration:none;
+    color:#444;
+    transition:.3s;
+}
+
+.social a:hover{
+
+    transform:translateY(-5px);
+}
+
+/*==========================
+RESPONSIVE
+===========================*/
+
+@media(max-width:900px){
+
+nav{
+
+    flex-direction:column;
+    height:auto;
+    padding:20px;
+    gap:20px;
+}
+
+nav ul{
+
+    gap:25px;
+    flex-wrap:wrap;
+    justify-content:center;
+}
+
+.hero{
+
+    grid-template-columns:1fr;
+    text-align:center;
+}
+
+.hero-image{
+
+    width:300px;
+    height:300px;
+}
+
+.projects{
+
+    grid-template-columns:1fr;
+}
+
+.project-grid{
+
+    grid-template-columns:1fr;
+}
+
+.services-container{
+
+    flex-direction:column;
+}
+
+}
+
+</style>
+
+</head>
+
+<body>
+
+<header>
+
+<nav>
+
+<ul>
+<li><a href="#">Home</a></li>
+<li><a href="#servicios">Servicios</a></li>
+</ul>
+
+<div class="logo">
+Paula<br>Martinez
+</div>
+
+<ul>
+<li><a href="#proyectos">Proyectos</a></li>
+<li><a href="#contacto">Contacto</a></li>
+</ul>
+
+</nav>
+
+</header>
+
+
+<section class="hero">
+
+<div class="hero-image"></div>
+
+<div class="hero-text">
+
+<h1>Hola, soy Paula</h1>
+
+<p>
+Diseñadora Industrial enfocada en crear experiencias funcionales,
+estéticas y centradas en el usuario.
+</p>
+
+<a href="#proyectos" class="btn">Ver proyectos</a>
+
+</div>
+
+</section>
+
+
+<section class="services" id="servicios">
+
+<div class="services-container">
+
+<div class="service">
+<div class="icon">✿</div>
+<h3>UX/UI</h3>
+</div>
+
+<div class="service">
+<div class="icon">✿</div>
+<h3>Branding</h3>
+</div>
+
+<div class="service">
+<div class="icon">✿</div>
+<h3>Diseño Industrial</h3>
+</div>
+
+</div>
+
+</section>
+
+
+<section class="projects" id="proyectos">
+
+<div>
+
+<h2>
+Proyectos<br>
+destacados
+</h2>
+
+</div>
+
+<div class="project-grid">
+
+<div class="project"></div>
+
+<div class="project"></div>
+
+</div>
+
+</section>
+
+
+<section class="contact" id="contacto">
+
+<h2>Conectemos</h2>
+
+<div class="social">
+
+<a href="#">○</a>
+<a href="#">○</a>
+<a href="#">○</a>
+
+</div>
+
+</section>
+
+</body>
+</html>
